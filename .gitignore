@@ -1,0 +1,13 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略强化学习的模型文件和日志
+*.pth
+*.zip
+logs/
+results/
+
+# 忽略虚拟环境
+venv/
+.venv/
